@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack Game</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Blackjack</h1>
+    <input type="text" id="player-name" placeholder="Enter your name">
+    <button id="set-name-btn" onclick="changePlayerName()">Set Name</button>
+    <p id="message-el">Want to play a round?</p>
+    <p id="cards-el">Cards:</p>
+    <p id="sum-el">Sum:</p>
+    <p id="dealer-el">Dealer Cards:</p>
+    <button onclick="decreaseBet()">- BET</button>
+    <button onclick="increaseBet()">+ BET</button>
+    <button onclick="newCard()">HIT</button>
+    <button onclick="holdCard()">STAND</button>
+    <button onclick="startGame()">START GAME</button>
+    <button onclick="resetGame()">NEW GAME</button>
+    <p id="player-el"></p>
+    <p id="bet-el"></p>
+</body>
+
+</html>
